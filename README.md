@@ -27,7 +27,6 @@ H = Δ a†a + g(a†σ₋ + aσ₊) [+ (Ω/2)(σ₊+σ₋)]; collapse operators
 qd_cavity.py        physics: Purcell, g2, indistinguishability (QuTiP)
 perceval_bridge.py  noisy HOM visibility from (I, g2, T)
 run_all.py          reproduces every figure and number
-figures/ results/ report/ (report.tex, report.pdf: 2 pages)
 ```
 
 ## Limitations
