@@ -33,8 +33,3 @@ figures/ results/ report/ (report.tex, report.pdf: 2 pages)
 ## Limitations
 One two-level emitter; no phonon sideband, spectral diffusion or fine structure; g²(0) from CW weak driving (pulsed re-excitation
 not modelled); background light via a simple incoherent-mixing assumption; parameters illustrative, not fitted to a device; Fock space truncated at 3.
-
-## References
-Somaschi et al., Nat. Photon. 10, 340 (2016), doi:10.1038/nphoton.2016.23 (I = 0.9956, g²(0) = 0.0028; verified); Heurtel et al., Quantum 7, 931 (2023) (verified);
-Kiraz et al., PRA 69, 032305 (2004); Johansson et al., CPC 183, 1760 (2012); Senellart et al., Nat. Nano. 12, 1026 (2017) (last three from memory: check).
-MIT licence.
