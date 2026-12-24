@@ -1,0 +1,4 @@
+numpy
+matplotlib
+qutip>=5.0
+perceval-quandela>=1.0

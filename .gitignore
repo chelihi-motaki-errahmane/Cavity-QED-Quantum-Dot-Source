@@ -1,0 +1,12 @@
+.venv/
+venv/
+__pycache__/
+*.pyc
+.ipynb_checkpoints/
+.DS_Store
+# LaTeX build files (keep report.tex and report.pdf)
+*.aux
+*.log
+*.out
+*.toc
+*.synctex.gz
