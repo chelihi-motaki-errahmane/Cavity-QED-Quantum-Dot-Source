@@ -9,7 +9,7 @@ indistinguishability I are passed into a noisy Hong-Ou-Mandel circuit (Perceval)
 ```bash
 python -m venv .venv && source .venv/bin/activate
 pip install -r requirements.txt
-python run_all.py      # ~20 s -> figures/fig1..fig4, results/results.json
+python run_all.py      # ~20 s -> figures/fig1..fig4
 ```
 
 ## Model (units of γ = 1/T1; one unit ≈ 1 ns)
